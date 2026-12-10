@@ -1,0 +1,282 @@
+[
+  {
+    "id": "fma-070212",
+    "arm": "clean",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / modern / modern"
+  },
+  {
+    "id": "fma-070212",
+    "arm": "aged",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / aged / modern"
+  },
+  {
+    "id": "fma-070213",
+    "arm": "clean",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / modern / modern"
+  },
+  {
+    "id": "fma-070213",
+    "arm": "aged",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / aged / modern"
+  },
+  {
+    "id": "fma-070217",
+    "arm": "clean",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / modern / modern"
+  },
+  {
+    "id": "fma-070217",
+    "arm": "aged",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / aged / modern"
+  },
+  {
+    "id": "fma-070219",
+    "arm": "clean",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / modern / modern"
+  },
+  {
+    "id": "fma-070219",
+    "arm": "aged",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / aged / modern"
+  },
+  {
+    "id": "fma-070221",
+    "arm": "clean",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / modern / modern"
+  },
+  {
+    "id": "fma-070221",
+    "arm": "aged",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / aged / modern"
+  },
+  {
+    "id": "fma-070223",
+    "arm": "clean",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / modern / modern"
+  },
+  {
+    "id": "fma-070223",
+    "arm": "aged",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / aged / modern"
+  },
+  {
+    "id": "fma-070225",
+    "arm": "clean",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / modern / modern"
+  },
+  {
+    "id": "fma-070225",
+    "arm": "aged",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / aged / modern"
+  },
+  {
+    "id": "fma-052929",
+    "arm": "clean",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / modern / modern"
+  },
+  {
+    "id": "fma-052929",
+    "arm": "aged",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / aged / modern"
+  },
+  {
+    "id": "fma-091205",
+    "arm": "clean",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / modern / modern"
+  },
+  {
+    "id": "fma-091205",
+    "arm": "aged",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / aged / modern"
+  },
+  {
+    "id": "fma-070229",
+    "arm": "clean",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / modern / modern"
+  },
+  {
+    "id": "fma-070229",
+    "arm": "aged",
+    "context_shape": [
+      1,
+      300,
+      128
+    ],
+    "mask_1_0_1": true,
+    "source_A_is_silence": true,
+    "source_B_equals_composite_target_B": true,
+    "instruction": "repaint",
+    "target": "modern / aged / modern"
+  }
+]

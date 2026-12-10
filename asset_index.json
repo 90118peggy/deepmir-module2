@@ -1,0 +1,41 @@
+{
+  "ACE_code_commit": "ca1e85fe9430179831e6bc6be790c332190a3866",
+  "ACE_base_repository": "ACE-Step/acestep-v15-base",
+  "ACE_base_revision": "e432212fec32b8965a14ffa57ae653438d6abd14",
+  "ACE_base_sha256": "4177f600501a6d4bd81cadaa0abac557ffd15c54e5c8cb52053cdb24a0844d6b",
+  "VAE_Qwen_revision": "19671f406d603126926c1b7e2adc169acbcade22",
+  "FMA_metadata_sha256": "f73260fd112b8cd42bcd4f7c8918fc66b19d9d4c7b97f4faedce524b59e95d6b",
+  "MERT_revision": "12af15fef9d0ac838c3f475bfbbf26d2060dd4f5",
+  "whisper_base_revision": "911407f4214e0e1d82085af863093ec0b66f9cd6",
+  "document_library_id": "libfile_fde3_f-cf34560be5408191aaac70662c54ff4d_5657c56e7f288191abb00c431dd23c9e",
+  "guide": {
+    "original": "/workspace/scratch/e08f24560888/deepmir-module2-aging-20261204/outputs/01-DeepMIR-ACE085-clean.wav",
+    "original_sha256": "59c1a62f0b2e6f9313670d0aaf77c75f889dee73fa53a74f17dfe826401bb7a8",
+    "guide_library_id": "libfile_fde3_f-5f1862b62c808191aedd0cc3d862d7dd_5657c56e7f288191abb00c431dd23c9e",
+    "guide_sha256": "68b8b3a35797f99f5ecf6b36edee7fa95c735ec12883bd967d14fc88358b6e33",
+    "caption": "Original English R&B lead with expressive natural singing, syncopated phrasing, sustained phrase endings, intimate delivery, steady indie pop drums, bass and electric guitar, contemporary detailed studio production. 160 BPM, E major. Sing only the supplied English lyrics in the first 12 seconds.",
+    "lyrics": "[Verse]\nI left the desk light on\nThe blue screen hums, but I can't sleep\nYou lean in close, then leave\nHere we go",
+    "A_seconds": [
+      0,
+      12
+    ],
+    "B_seconds": [
+      12,
+      24
+    ],
+    "model_sample_rate": 48000,
+    "delivery_sample_rate": 44100,
+    "seed": 3029,
+    "cover_strength": 0.85,
+    "steps": 50,
+    "guidance": 7,
+    "repaint_injection_ratio": 1,
+    "crossfade": 0,
+    "scope": "experimental cover-guide + repaint LoRA, not a hard MIDI lock or final quality validation",
+    "elapsed_seconds": 47.94982552528381,
+    "peak_rss_mb": 4953.32421875
+  },
+  "hardware": "CPU only, no paid compute, 9.96 GB RAM",
+  "original_windows_project_modified": false,
+  "LoRA_checkpoints_kept_local": true
+}

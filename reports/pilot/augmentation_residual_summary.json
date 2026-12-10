@@ -1,0 +1,32 @@
+{
+  "rolloff85_hz": {
+    "median_absolute_residual": 58.59375,
+    "min": -1687.5,
+    "max": 93.75
+  },
+  "side_mid_db": {
+    "median_absolute_residual": 0.0,
+    "min": 0.0,
+    "max": 66.69379700552776
+  },
+  "lufs": {
+    "median_absolute_residual": 1.7763568394002505e-14,
+    "min": -1.25710407410687,
+    "max": 3.907985046680551e-14
+  },
+  "crest_db": {
+    "median_absolute_residual": 2.43923662868184e-06,
+    "min": -4.341866046066432,
+    "max": 1.5089656280053987e-06
+  },
+  "short_range_db": {
+    "median_absolute_residual": 3.3738987956072934,
+    "min": -7.239738762559355,
+    "max": 6.785739625658135
+  },
+  "quiet10_dbfs": {
+    "median_absolute_residual": 2.1640878328156816,
+    "min": -3.7491628484024453,
+    "max": 4.736325153300498
+  }
+}

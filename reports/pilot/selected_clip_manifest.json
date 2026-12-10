@@ -1,0 +1,132 @@
+[
+  {
+    "id": "fma-070212",
+    "song_crop_start": 92,
+    "duration": 12,
+    "preserve_seconds": [
+      4,
+      8
+    ],
+    "source_page": "https://monkturner.bandcamp.com/track/the-illuminated-self-white-feat-jacke-karashae",
+    "source_asr_agreement": 1.0,
+    "alignment_audited": false,
+    "sections_beats_verified": false
+  },
+  {
+    "id": "fma-070213",
+    "song_crop_start": 64,
+    "duration": 12,
+    "preserve_seconds": [
+      4,
+      8
+    ],
+    "source_page": "https://monkturner.bandcamp.com/track/totally-blue-feat-fascinoma-and-the-emergency-songs-band",
+    "source_asr_agreement": 1.0,
+    "alignment_audited": false,
+    "sections_beats_verified": false
+  },
+  {
+    "id": "fma-070217",
+    "song_crop_start": 32,
+    "duration": 12,
+    "preserve_seconds": [
+      4,
+      8
+    ],
+    "source_page": "https://monkturner.bandcamp.com/track/as-i-am-deep-sea-blue-feat-larissa-fedoryka",
+    "source_asr_agreement": 1.0,
+    "alignment_audited": false,
+    "sections_beats_verified": false
+  },
+  {
+    "id": "fma-070219",
+    "song_crop_start": 65,
+    "duration": 12,
+    "preserve_seconds": [
+      4,
+      8
+    ],
+    "source_page": "https://monkturner.bandcamp.com/track/i-know-youre-out-there-zymenchlora-feat-ryan-hobler",
+    "source_asr_agreement": 1.0,
+    "alignment_audited": false,
+    "sections_beats_verified": false
+  },
+  {
+    "id": "fma-070221",
+    "song_crop_start": 62,
+    "duration": 12,
+    "preserve_seconds": [
+      4,
+      8
+    ],
+    "source_page": "https://monkturner.bandcamp.com/track/shes-so-grey-feat-jenny-san-angel",
+    "source_asr_agreement": 1.0,
+    "alignment_audited": false,
+    "sections_beats_verified": false
+  },
+  {
+    "id": "fma-070223",
+    "song_crop_start": 34,
+    "duration": 12,
+    "preserve_seconds": [
+      4,
+      8
+    ],
+    "source_page": "https://monkturner.bandcamp.com/track/passing-through-purple-feat-casey-cole",
+    "source_asr_agreement": 1.0,
+    "alignment_audited": false,
+    "sections_beats_verified": false
+  },
+  {
+    "id": "fma-070225",
+    "song_crop_start": 70,
+    "duration": 12,
+    "preserve_seconds": [
+      4,
+      8
+    ],
+    "source_page": "https://monkturner.bandcamp.com/track/you-and-me-cerulean-feat-quincy-surasmith",
+    "source_asr_agreement": 1.0,
+    "alignment_audited": false,
+    "sections_beats_verified": false
+  },
+  {
+    "id": "fma-052929",
+    "song_crop_start": 64,
+    "duration": 12,
+    "preserve_seconds": [
+      4,
+      8
+    ],
+    "source_page": "https://lorenzosmusic.bandcamp.com/track/just-had-to-let-you-know",
+    "source_asr_agreement": 1.0,
+    "alignment_audited": false,
+    "sections_beats_verified": false
+  },
+  {
+    "id": "fma-091205",
+    "song_crop_start": 34,
+    "duration": 12,
+    "preserve_seconds": [
+      4,
+      8
+    ],
+    "source_page": "https://lorenzosmusic.bandcamp.com/track/picture-it-all",
+    "source_asr_agreement": 1.0,
+    "alignment_audited": false,
+    "sections_beats_verified": false
+  },
+  {
+    "id": "fma-070229",
+    "song_crop_start": 34,
+    "duration": 12,
+    "preserve_seconds": [
+      4,
+      8
+    ],
+    "source_page": "https://monkturner.bandcamp.com/track/princess-magenta-feat-davin-givhan",
+    "source_asr_agreement": 1.0,
+    "alignment_audited": false,
+    "sections_beats_verified": false
+  }
+]

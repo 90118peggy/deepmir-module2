@@ -1,0 +1,212 @@
+{
+  "method": "frozen MERT-v1-95M last-layer mean + L2 ridge linear classifier; lambda=10 fixed before heldout",
+  "train_tracks": 29,
+  "train_artists": 7,
+  "heldout_tracks": 6,
+  "heldout_artists": 2,
+  "artist_overlap": false,
+  "heldout_accuracy": 0.16666666666666666,
+  "heldout_balanced_accuracy": 0.125,
+  "predictions": [
+    {
+      "id": "fma-046012",
+      "artist": "Obits",
+      "truth": "modern",
+      "prediction": "pre2000",
+      "score": -0.14165961483225573
+    },
+    {
+      "id": "fma-046013",
+      "artist": "Obits",
+      "truth": "modern",
+      "prediction": "pre2000",
+      "score": -1.0613119466880818
+    },
+    {
+      "id": "fma-011912",
+      "artist": "Jasmine Love Bomb",
+      "truth": "pre2000",
+      "prediction": "modern",
+      "score": 0.3424341360169165
+    },
+    {
+      "id": "fma-011913",
+      "artist": "Jasmine Love Bomb",
+      "truth": "pre2000",
+      "prediction": "pre2000",
+      "score": -0.34176278005928695
+    },
+    {
+      "id": "fma-011914",
+      "artist": "Jasmine Love Bomb",
+      "truth": "pre2000",
+      "prediction": "modern",
+      "score": 0.22318979824865498
+    },
+    {
+      "id": "fma-011915",
+      "artist": "Jasmine Love Bomb",
+      "truth": "pre2000",
+      "prediction": "modern",
+      "score": 0.034914853076565305
+    }
+  ],
+  "distributions": {
+    "D1_train": {
+      "song_count": 10,
+      "artist_count": 2,
+      "descriptive_song_quantiles": {
+        "rolloff85_hz": [
+          523.046875,
+          699.21875,
+          966.0156249999999
+        ],
+        "side_mid_db": [
+          -15.979365707328732,
+          -12.623198525019653,
+          -9.208357830706266
+        ],
+        "lufs": [
+          -15.754584683963069,
+          -13.508559433266921,
+          -8.94422821387432
+        ],
+        "crest_db": [
+          10.95487025343974,
+          13.731895122668263,
+          15.970054559085908
+        ],
+        "short_range_db": [
+          5.758683685810921,
+          8.165441487805193,
+          10.688974741050696
+        ],
+        "quiet10_dbfs": [
+          -25.652722491976185,
+          -19.775285242529776,
+          -16.139063567071595
+        ]
+      }
+    },
+    "D2_calibration": {
+      "song_count": 19,
+      "artist_count": 5,
+      "descriptive_song_quantiles": {
+        "rolloff85_hz": [
+          394.53125,
+          843.75,
+          2447.65625
+        ],
+        "side_mid_db": [
+          -104.91423233350547,
+          -11.935425033471235,
+          -9.157014376753809
+        ],
+        "lufs": [
+          -21.69119520621507,
+          -17.131171306762344,
+          -12.140707176267332
+        ],
+        "crest_db": [
+          13.825393618676847,
+          14.955159771268683,
+          16.917935927904658
+        ],
+        "short_range_db": [
+          4.303576576530031,
+          7.563286547887177,
+          11.110309705382717
+        ],
+        "quiet10_dbfs": [
+          -31.254350534410072,
+          -24.269989046246053,
+          -17.015829531334763
+        ]
+      }
+    },
+    "D1_heldout": {
+      "song_count": 2,
+      "artist_count": 1,
+      "descriptive_song_quantiles": {
+        "rolloff85_hz": [
+          319.140625,
+          548.828125,
+          778.515625
+        ],
+        "side_mid_db": [
+          -11.798705474682377,
+          -10.74838246445071,
+          -9.698059454219042
+        ],
+        "lufs": [
+          -15.068294401991617,
+          -14.27640371159065,
+          -13.484513021189684
+        ],
+        "crest_db": [
+          14.016491072592375,
+          14.888770569169658,
+          15.761050065746943
+        ],
+        "short_range_db": [
+          6.669682078669649,
+          6.828493041446082,
+          6.987304004222516
+        ],
+        "quiet10_dbfs": [
+          -20.770396548061715,
+          -19.964811468192345,
+          -19.159226388322978
+        ]
+      }
+    },
+    "D2_heldout": {
+      "song_count": 4,
+      "artist_count": 1,
+      "descriptive_song_quantiles": {
+        "rolloff85_hz": [
+          3040.234375,
+          3736.328125,
+          6756.640625000001
+        ],
+        "side_mid_db": [
+          -8.445940867102598,
+          -6.6999173064596995,
+          -4.783683836612951
+        ],
+        "lufs": [
+          -12.462597750513924,
+          -11.674991337625013,
+          -10.884595486219984
+        ],
+        "crest_db": [
+          14.87358027011972,
+          15.023073193135696,
+          15.862422115010798
+        ],
+        "short_range_db": [
+          5.094901312763132,
+          5.874410479418272,
+          8.31296842056589
+        ],
+        "quiet10_dbfs": [
+          -20.14210697082729,
+          -19.05871920467973,
+          -17.796032060287136
+        ]
+      }
+    }
+  },
+  "excluded_master_uncertain": [
+    "fma-010575",
+    "fma-010577"
+  ],
+  "formal_era_classifier_validated": false,
+  "limitations": [
+    "Two heldout artists cannot establish era generalization.",
+    "Modern training uses two artists; genre, performance and mastering remain confounded.",
+    "Quiet-frame energy is not isolated noise.",
+    "MP3 source/mastering quality affects measurements.",
+    "Code Monkey 2006 demo is outside the pre-2000 cohort."
+  ]
+}

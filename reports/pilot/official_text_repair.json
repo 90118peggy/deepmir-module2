@@ -1,0 +1,11 @@
+{
+  "official_prompt_helper_used": true,
+  "prompt": "# Instruction\nRepaint the mask area based on the given conditions:\n\n# Caption\nOriginal English R&B lead with expressive natural singing, syncopated phrasing, sustained phrase endings, intimate delivery, steady indie pop drums, bass and electric guitar, contemporary detailed studio production. 160 BPM, E major. Sing only the supplied English lyrics in the first 12 seconds.\n\n# Metas\n- bpm: 160\n- timesignature: 4\n- keyscale: E major\n- duration: 24 seconds\n<|endoftext|>\n",
+  "lyrics_envelope": "# Languages\nen\n\n# Lyric\n[Verse]\nI left the desk light on\nThe blue screen hums, but I can't sleep\nYou lean in close, then leave\nHere we go<|endoftext|>",
+  "text_token_count": 116,
+  "lyric_token_count": 44,
+  "seconds": 2.674614906311035,
+  "earlier_training_format_deviation": "60-step precheck used raw lyrics without official language/end markers and instruction without final colon. Original caches and adapters preserved; this run corrects inference only, not retrospectively training.",
+  "formal_training_requires_rebuild": true,
+  "no_lyric_words_changed": true
+}

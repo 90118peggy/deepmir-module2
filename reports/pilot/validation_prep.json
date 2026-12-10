@@ -1,0 +1,20 @@
+{
+  "stage": "prep",
+  "checks": {
+    "raw_audio_files_sha256_verified": 38,
+    "artist_disjoint_splits": true,
+    "ten_distinct_lyric_agreement_clips": true,
+    "composite_targets_only_change_protected_interval": true,
+    "twenty_prepared_decoder_contracts": true,
+    "original_deepmir_file_unchanged": true
+  },
+  "passed": true,
+  "not_claimed": [
+    "formal era classifier success",
+    "noise-only calibration",
+    "ground-truth word timestamps",
+    "hard MIDI fidelity",
+    "style or naturalness improvement",
+    "full-scale 1000-song LoRA training"
+  ]
+}

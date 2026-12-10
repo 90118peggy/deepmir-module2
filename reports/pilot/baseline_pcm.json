@@ -1,0 +1,9 @@
+{
+  "B_pcm_sha256": "41f48e2e0c6c5bdbf38bc6c1a879e69362c9843688785983fdcfaddd511f25b4",
+  "seam_B_minus_A_rms_db": {
+    "100": 47.62078036156043,
+    "500": 47.69792003148619
+  },
+  "A_peak_int16": 31456,
+  "source": "existing supplied DeepMIR 24-second WAV, not claimed original studio master"
+}

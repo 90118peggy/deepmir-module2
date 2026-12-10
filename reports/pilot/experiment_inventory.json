@@ -1,0 +1,35 @@
+{
+  "raw_model_outputs": [
+    "outputs/demo_clean/raw_decoder_float_48k.wav",
+    "outputs/demo_aged/raw_decoder_float_48k.wav",
+    "outputs/demo_clean_official/raw_decoder_float_48k.wav",
+    "outputs/demo_aged_official/raw_decoder_float_48k.wav"
+  ],
+  "adapters": [
+    "outputs/lora_clean_60steps",
+    "outputs/lora_aged_60steps"
+  ],
+  "prior_outputs_preserved": true,
+  "no_external_audio_services": true,
+  "method_status": "small-data precheck; full document method and quality gates incomplete",
+  "logs": [
+    "train_clean.log",
+    "train_aged.log",
+    "infer_clean.log",
+    "infer_clean_retry.log",
+    "render_aged.log",
+    "render_clean_official.log",
+    "render_aged_official.log"
+  ],
+  "failed_original_inference": "reports/infer_clean.log; None text for official cover switch; repaired and retried separately",
+  "training_format_deviation": "Legacy lyrics envelope; official text repair currently inference-only",
+  "formal_training_paused_reasons": [
+    "dataset rights signals conflict",
+    "insufficient size and artist diversity",
+    "recording/master provenance gaps",
+    "unverified word/beat/section timing",
+    "era classifier heldout failure",
+    "training text needs official-format rebuild"
+  ],
+  "next_official_cache_script_test_status": "syntax checked; not executed as training; never claimed new adapters"
+}

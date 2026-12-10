@@ -1,0 +1,574 @@
+{
+  "tracks": [
+    {
+      "id": "fma-070212",
+      "artist": "Monk Turner",
+      "title": "The Illuminated Self (White)",
+      "license": "Attribution-NonCommercial",
+      "license_url": null,
+      "source_page": "https://freemusicarchive.org/music/Monk_Turner/Kaleidoscope",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Monk_Turner/Kaleidoscope/01_The_Illuminated_Self_White\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/"
+      },
+      "rights_signals_conflict": true,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-070213",
+      "artist": "Monk Turner",
+      "title": "Totally (Blue)",
+      "license": "Attribution-NonCommercial",
+      "license_url": null,
+      "source_page": "https://freemusicarchive.org/music/Monk_Turner/Kaleidoscope",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Monk_Turner/Kaleidoscope/02_Totally_Blue\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/"
+      },
+      "rights_signals_conflict": true,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-070217",
+      "artist": "Monk Turner",
+      "title": "As I Am (Deep Sea Blue)",
+      "license": "Attribution-NonCommercial",
+      "license_url": null,
+      "source_page": "https://freemusicarchive.org/music/Monk_Turner/Kaleidoscope",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Monk_Turner/Kaleidoscope/06_As_I_Am_Deep_Sea_Blue\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/"
+      },
+      "rights_signals_conflict": true,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-070219",
+      "artist": "Monk Turner",
+      "title": "I Know You're Out There (Zymenchlora)",
+      "license": "Attribution-NonCommercial",
+      "license_url": null,
+      "source_page": "https://freemusicarchive.org/music/Monk_Turner/Kaleidoscope",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Monk_Turner/Kaleidoscope/08_I_Know_Youre_Out_There_Zymenchlora\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/"
+      },
+      "rights_signals_conflict": true,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-070221",
+      "artist": "Monk Turner",
+      "title": "She's so (Grey)",
+      "license": "Attribution-NonCommercial",
+      "license_url": null,
+      "source_page": "https://freemusicarchive.org/music/Monk_Turner/Kaleidoscope",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Monk_Turner/Kaleidoscope/10_Shes_so_Grey\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/"
+      },
+      "rights_signals_conflict": true,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-070223",
+      "artist": "Monk Turner",
+      "title": "Passing Through (Purple)",
+      "license": "Attribution-NonCommercial",
+      "license_url": null,
+      "source_page": "https://freemusicarchive.org/music/Monk_Turner/Kaleidoscope",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Monk_Turner/Kaleidoscope/12_Passing_Through_Purple\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/"
+      },
+      "rights_signals_conflict": true,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-070225",
+      "artist": "Monk Turner",
+      "title": "You and Me (Cerulean)",
+      "license": "Attribution-NonCommercial",
+      "license_url": null,
+      "source_page": "https://freemusicarchive.org/music/Monk_Turner/Kaleidoscope",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Monk_Turner/Kaleidoscope/14_You_and_Me_Cerulean\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/"
+      },
+      "rights_signals_conflict": true,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-052928",
+      "artist": "Lorenzo's Music",
+      "title": "You Got To Feel It Tonight",
+      "license": "Attribution-ShareAlike 3.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_page": "https://freemusicarchive.org/music/Lorenzos_Music/Just_Had_To_Let_You_Know",
+      "embedded_license_signals": {
+        "copyright": "Attribution-ShareAlike: http://creativecommons.org/licenses/by-sa/3.0/",
+        "comment": "URL: http://freemusicarchive.org/music/Lorenzos_Music/Just_Had_To_Let_You_Know/Lorenzos_Music_-_Just_Had_To_Let_You_Know_-_01_You_Got_To_Feel_It_Tonight\r\nComments: http://freemusicarchive.org/\r\nCurator: Music Manumit\r\nCopyright: Attribution-ShareAlike: http://creativecommons.org/licenses/by-sa/3.0/\r\nComposer: Tom Ray / Mark Whitcomb / Scott Beardsley / Cliff Hammer / Eric Brusewitz"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-052929",
+      "artist": "Lorenzo's Music",
+      "title": "Just Had To Let You Know",
+      "license": "Attribution-ShareAlike 3.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_page": "https://freemusicarchive.org/music/Lorenzos_Music/Just_Had_To_Let_You_Know",
+      "embedded_license_signals": {
+        "copyright": "Creative Commons Attribution-NonCommercial-NoDerivatives (aka Music Sharing): http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "comment": "URL: http://freemusicarchive.org/music/Lorenzos_Music/Just_Had_To_Let_You_Know/Lorenzos_Music_-_Just_Had_To_Let_You_Know_-_02_Just_Had_To_Let_You_Know_1869\r\nComments: http://freemusicarchive.org/\r\nCurator: Music Manumit\r\nCopyright: Creative Commons Attribution-NonCommercial-NoDerivatives (aka Music Sharing): http://creativecommons.org/licenses/by-nc-nd/3.0/"
+      },
+      "rights_signals_conflict": true,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-091205",
+      "artist": "Lorenzo's Music",
+      "title": "Picture it all",
+      "license": "Attribution-ShareAlike 3.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_page": "https://freemusicarchive.org/music/Lorenzos_Music/Picture_it_all/Lorenzos_Music_-_01_Picture_It_All/",
+      "embedded_license_signals": {
+        "copyright": "Attribution-ShareAlike: http://creativecommons.org/licenses/by-sa/3.0/",
+        "comment": "URL: http://freemusicarchive.org/music/Lorenzos_Music/Picture_it_all/Lorenzos_Music_-_01_Picture_It_All\r\nComments: http://freemusicarchive.org/\r\nCurator: Music Manumit\r\nCopyright: Attribution-ShareAlike: http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": false,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-070229",
+      "artist": "Monk Turner",
+      "title": "Princess (Magenta)",
+      "license": "Attribution-NonCommercial",
+      "license_url": null,
+      "source_page": "https://freemusicarchive.org/music/Monk_Turner/Kaleidoscope",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Monk_Turner/Kaleidoscope/18_Princess_Magenta\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 United States: http://creativecommons.org/licenses/by-nc-nd/3.0/us/"
+      },
+      "rights_signals_conflict": true,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-046012",
+      "artist": "Obits",
+      "title": "SUD (Caledonia Lounge, 2011)",
+      "license": "Attribution-NonCommercial 3.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Obits/Live_at_Caledonia_Lounge_3212011",
+      "embedded_license_signals": {
+        "copyright": "Attribution-NonCommercial: http://creativecommons.org/licenses/by-nc/3.0/",
+        "comment": "URL: http://freemusicarchive.org/music/Obits/Live_at_Caledonia_Lounge_32111/SUD_1993\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-NonCommercial: http://creativecommons.org/licenses/by-nc/3.0/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-046013",
+      "artist": "Obits",
+      "title": "I Blame Myself  (Caledonia Lounge, 2011)",
+      "license": "Attribution-NonCommercial 3.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Obits/Live_at_Caledonia_Lounge_3212011",
+      "embedded_license_signals": {
+        "copyright": "Attribution-NonCommercial: http://creativecommons.org/licenses/by-nc/3.0/",
+        "comment": "URL: http://freemusicarchive.org/music/Obits/Live_at_Caledonia_Lounge_32111/I_Blame_Myself\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-NonCommercial: http://creativecommons.org/licenses/by-nc/3.0/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-082462",
+      "artist": "Throwing Muses",
+      "title": "Stand Up",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985/1_-_Stand_Up\r\nComments: http://freemusicarchive.org/\r\nCurators: AS220 Youth, AS220\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-082463",
+      "artist": "Throwing Muses",
+      "title": "Santa Claus",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985/2_-_Santa_Claus\r\nComments: http://freemusicarchive.org/\r\nCurators: AS220 Youth, AS220\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-082464",
+      "artist": "Throwing Muses",
+      "title": "Not Too Soon",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985/3_-_Not_Too_Soon\r\nComments: http://freemusicarchive.org/\r\nCurators: AS220 Youth, AS220\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-082465",
+      "artist": "Throwing Muses",
+      "title": "Doghouse / The Burrow",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985/4_-_Doghouse__The_Burrow\r\nComments: http://freemusicarchive.org/\r\nCurators: AS220 Youth, AS220\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-082466",
+      "artist": "Throwing Muses",
+      "title": "Dirt Is On The Floor",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985/5-_Dirt_Is_On_The_Floor\r\nComments: http://freemusicarchive.org/\r\nCurators: AS220 Youth, AS220\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-082467",
+      "artist": "Throwing Muses",
+      "title": "The Letter / The Party",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985/6_-_The_Letter__The_Party\r\nComments: http://freemusicarchive.org/\r\nCurators: AS220 Youth, AS220\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-082468",
+      "artist": "Throwing Muses",
+      "title": "America (She Can't Say No)",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985/7_-_America_She_Cant_Say_No\r\nComments: http://freemusicarchive.org/\r\nCurators: AS220 Youth, AS220\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-082469",
+      "artist": "Throwing Muses",
+      "title": "And A She-Wolf After The War",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Throwing_Muses/Live_on_Noise_from_Neville_1985/8_-_And_A_She-Wolf_After_The_War\r\nComments: http://freemusicarchive.org/\r\nCurators: AS220 Youth, AS220\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-056658",
+      "artist": "Smooch",
+      "title": "Good Catch (WGNS recording)",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Smooch/WGNS_session_Feb_20_1993",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Smooch/WGNS_session_Feb_20_1993/Good_Catch_WGNS_recording\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-056659",
+      "artist": "Smooch",
+      "title": "Vexation (WGNS recording)",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Smooch/WGNS_session_Feb_20_1993",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Smooch/WGNS_session_Feb_20_1993/Vexation_WGNS_recording\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-010575",
+      "artist": "Bobb Trimble",
+      "title": "Premonitions: The Fantasy",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Bobb_Trimble/Harvest_of_Dreams",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Bobb_Trimble/Harvest_of_Dreams/Premonitions_The_Fantasy\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/\r\nComposer: Bobb Trimble"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-010577",
+      "artist": "Bobb Trimble",
+      "title": "One Mile From Heaven (short version)",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Bobb_Trimble/Iron_Curtain_Innocence",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Bobb_Trimble/Iron_Curtain_Innocence/One_Mile_From_Heaven_short_version\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/\r\nComposer: Bobb Trimble"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-016337",
+      "artist": "Twizzle",
+      "title": "Falling",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Twizzle/Soda_Fountain",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Twizzle/Soda_Fountain/csr002-01-twizzle-fallingmp3\r\nComments: http://freemusicarchive.org/\r\nCurator: Oddio Overplay\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-016338",
+      "artist": "Twizzle",
+      "title": "Black Elk Mountain",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Twizzle/Soda_Fountain",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Twizzle/Soda_Fountain/csr002-02-twizzle-black-elk-mountainmp3\r\nComments: http://freemusicarchive.org/\r\nCurator: Oddio Overplay\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-016339",
+      "artist": "Twizzle",
+      "title": "This Is No Chanson",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Twizzle/Soda_Fountain",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Twizzle/Soda_Fountain/csr002-03-twizzle-this-is-no-chansonmp3\r\nComments: http://freemusicarchive.org/\r\nCurator: Oddio Overplay\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-042936",
+      "artist": "The Meta-matics",
+      "title": "Kkklown",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/The_Meta-matics/Complete_Discography",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/The_Meta-matics/Complete_Discography/01_Kkklown\r\nComments: http://freemusicarchive.org/\r\nCurators: WFMU, Living Myth\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-042937",
+      "artist": "The Meta-matics",
+      "title": "Police & Fleas",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/The_Meta-matics/Complete_Discography",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/The_Meta-matics/Complete_Discography/02_Police__Fleas\r\nComments: http://freemusicarchive.org/\r\nCurators: WFMU, Living Myth\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-042938",
+      "artist": "The Meta-matics",
+      "title": "Constructive Destruction",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/The_Meta-matics/Complete_Discography",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/The_Meta-matics/Complete_Discography/03_Constructive_Destruction\r\nComments: http://freemusicarchive.org/\r\nCurators: WFMU, Living Myth\r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-062649",
+      "artist": "Pitchman",
+      "title": "AKA Nefarious",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Pitchman/Smoke_and_Mirrors",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: \r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-062650",
+      "artist": "Pitchman",
+      "title": "Dead Girls",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Pitchman/Smoke_and_Mirrors",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: \r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-062651",
+      "artist": "Pitchman",
+      "title": "Head The Size",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Pitchman/Smoke_and_Mirrors",
+      "embedded_license_signals": {
+        "copyright": "Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "comment": "URL: http://freemusicarchive.org/music/Pitchman/Smoke_and_Mirrors/Head_The_Size\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: Attribution-Noncommercial-Share Alike 3.0 United States: http://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-011912",
+      "artist": "Jasmine Love Bomb",
+      "title": "From Last Summer",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Jasmine_Love_Bomb",
+      "embedded_license_signals": {
+        "comment": "Behemoth"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-011913",
+      "artist": "Jasmine Love Bomb",
+      "title": "An Announcement",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Jasmine_Love_Bomb",
+      "embedded_license_signals": {
+        "comment": "Behemoth"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-011914",
+      "artist": "Jasmine Love Bomb",
+      "title": "Empire Sun",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Jasmine_Love_Bomb",
+      "embedded_license_signals": {
+        "comment": "Behemoth"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    },
+    {
+      "id": "fma-011915",
+      "artist": "Jasmine Love Bomb",
+      "title": "That River",
+      "license": "Attribution-Noncommercial-Share Alike 3.0 United States",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+      "source_page": "https://freemusicarchive.org/music/Jasmine_Love_Bomb",
+      "embedded_license_signals": {
+        "comment": "URL: http://freemusicarchive.org/music/Jasmine_Love_Bomb/That_River/That_River\r\nComments: http://freemusicarchive.org/\r\nCurator: \r\nCopyright: \r\nComposer: Jasmine Love Bomb"
+      },
+      "rights_signals_conflict": false,
+      "recording_year_explicit": true,
+      "eligibility": "local method precheck only; formal recording-year, alignment and rights gates not all passed"
+    }
+  ],
+  "metadata_vs_embedded_conflict_count": 9,
+  "artist_page_additional_conflict": "Monk Turner Bandcamp page uses ND while indexed FMA album/track metadata uses NC. Resolve before formal corpus use or redistribution.",
+  "formal_corpus_cleared": false,
+  "raw_audio_lyrics_checkpoints_publicly_distributed": false
+}

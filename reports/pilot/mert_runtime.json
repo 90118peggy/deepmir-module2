@@ -1,0 +1,8 @@
+{
+  "model_revision": "12af15fef9d0ac838c3f475bfbbf26d2060dd4f5",
+  "pytorch": "2.6.0+cpu",
+  "pooling": "last hidden layer, time mean; weighted mean over <=5 sec segments",
+  "sample_rate": 24000,
+  "normalization": "official Wav2Vec2FeatureExtractor, model input only",
+  "audio_uploaded": false
+}
